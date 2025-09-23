@@ -1,1 +1,1 @@
-find . -type f | cat
+find . -type f | wc -w
