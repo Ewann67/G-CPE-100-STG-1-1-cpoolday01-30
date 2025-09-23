@@ -1,1 +1,1 @@
-find . -iname "~*" -delete -or -iname "#*" -delete -and -iname "*#" -delete
+find . -iname "~*" -delete -or -name "#*" -and -name "*#" -delete
